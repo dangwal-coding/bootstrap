@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/bootstrap.css" />
+    <title>time-table</title>
+    <style>
+      .out-table {
+        margin: 15px;
+        padding: 15px;
+        width: 97%;
+      }
+      .time-table {
+        width: 98%;
+      }
+      .hour {
+        text-align: center;
+        font-size: 1.2rem;
+        font-weight: bold;
+        border: 3px solid #212529;
+        height: 270px;
+        margin-right: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .project {
+        text-align: center;
+        font-size: 1.2rem;
+        font-weight: bold;
+        border: 3px solid #212529;
+        height: 85px;
+        margin-left: 5px;
+        margin-right: 23px;
+        margin-top: 5px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .header-col {
+        font-size: 1.2rem;
+        font-weight: bold;
+        width: 19.19%;
+        display: flex;
+        margin-left: 5px;
+        margin-top: 5px;
+        align-items: center;
+        justify-content: center;
+        height: 40px;
+        border: 3px solid #212529;
+      }
+      .header-col-2 {
+        font-size: 1.2rem;
+        font-weight: bold;
+        width: 98%;
+        display: flex;
+        align-items: center;
+        margin-top: 5px;
+        justify-content: center;
+        height: 40px;
+        border: 3px solid #212529;
+      }
+      .header-col-3 {
+        font-size: 1.2rem;
+        font-weight: bold;
+        display: flex;
+        width: 24%;
+        margin-left: 5px;
+        align-items: center;
+        margin-top: 5px;
+        justify-content: center;
+        height: 40px;
+        border: 3px solid #212529;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container-fluid border border-dark border-5 out-table">
+      <div class="row py-2">
+        <div
+          class="col-12 p-3 text-center fs-3 fw-bold border border-3 border-dark time-table"
+        >
+          Time-Table
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-2 p-0" rowspan="3">
+          <div class="hour">Hour</div>
+        </div>
+        <div class="col-10 ps-2">
+          <div class="row">
+            <div class="col-2 header-col">Mon</div>
+            <div class="col-2 header-col">Tue</div>
+            <div class="col-2 header-col">Wed</div>
+            <div class="col-2 header-col">Thu</div>
+            <div class="col-2 header-col">Fri</div>
+          </div>
+          <div class="row">
+            <div class="col-2 header-col">Science</div>
+            <div class="col-2 header-col">Maths</div>
+            <div class="col-2 header-col">Science</div>
+            <div class="col-2 header-col">Maths</div>
+            <div class="col-2 header-col">Arts</div>
+          </div>
+          <div class="row">
+            <div class="col-2 header-col">English</div>
+            <div class="col-2 header-col">Hindi</div>
+            <div class="col-2 header-col">English</div>
+            <div class="col-2 header-col">Hindi</div>
+            <div class="col-2 header-col">Sports</div>
+          </div>
+          <div class="row">
+            <div class="col-12 header-col-2">Lunch</div>
+          </div>
+          <div class="row">
+            <div class="col-10">
+              <div class="row">
+                <div class="col-3 header-col-3">English</div>
+                <div class="col-3 header-col-3">Hindi</div>
+                <div class="col-3 header-col-3">English</div>
+                <div class="col-3 header-col-3">Hindi</div>
+              </div>
+              <div class="row">
+                <div class="col-3 header-col-3">Social</div>
+                <div class="col-3 header-col-3">History</div>
+                <div class="col-3 header-col-3">English</div>
+                <div class="col-3 header-col-3">Social</div>
+              </div>
+            </div>
+            <div class="col-2 p-0">
+              <div class="project">Project</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

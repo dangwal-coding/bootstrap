@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gmail</title>
+    <link href="css/bootstrap.css" rel="stylesheet  ">
+    <style>
+        .body {
+            min-height: 40vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .container {
+            width: 400px;
+            padding: 20px;
+            background-color: #f1f1f1;
+            border-radius: 10px;
+            border: 2px solid black;
+            text-align: center;
+        }
+
+        h1 {
+            color: #333;
+            margin-top: 20px;
+            font-size: 30px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .p1 {
+            color: #333;
+            margin-top: 20px;
+            font-size: 50px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        a{
+            text-decoration: none;
+            color: #007bff;
+        }
+        .center {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Google</h1>
+    <p class="p1">One account. All of Google</p>
+    <div class="center">
+    <div class="body">
+        <div class="container">
+            <p>Sign in to gmail account</p>
+            <img src="image.png" alt="Gmail Logo" style="width: 100px; height: 100px; margin-bottom: 20px;">
+            <form action="#">
+                <input type="email" placeholder="Enter your email" required>
+                <input type="password" placeholder="Enter your password" required>
+                <button type="submit" class="btn btn-primary">Submit</button>
+               <p>
+        <span style="float: left;">
+            <input type="checkbox" id="check"> <label for="check">Stay signed in</label> 
+        </span>
+        <span style="float: right;">
+            <a href="#">need help ?</a>
+        </span>
+    </p>            </form>
+        </div>
+            
+    </div>
+    <a href="#">Create your account</a>
+    <p style="margin-top: 60px;">One Google account For everything Google</p></div>
+</body>
+
+</html>
